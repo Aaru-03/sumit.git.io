@@ -8,26 +8,6 @@ document.querySelector(".letter-hi").textContent = `My dearest ${GIRLFRIEND_NAME
 document.querySelector(".final-section > .script").textContent = `One last thing, ${GIRLFRIEND_NAME}…`;
 document.querySelector(".signature").innerHTML = `${YOUR_NAME} <span>♥</span>`;
 
-function updateCountdown() {
-  const now = new Date();
-  // New Year 2027 in the visitor's local time.
-  const target = new Date(2027, 0, 1, 0, 0, 0);
-  let diff = target - now;
-  if (diff <= 0) {
-    document.getElementById("countdownLabel").textContent = "2027 is here! Let the beautiful memories begin. ❤️";
-    diff = 0;
-  }
-  const days = Math.floor(diff / 86400000);
-  const hours = Math.floor((diff / 3600000) % 24);
-  const minutes = Math.floor((diff / 60000) % 60);
-  const seconds = Math.floor((diff / 1000) % 60);
-  document.getElementById("days").textContent = String(days).padStart(2, "0");
-  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
-  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
-  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
-}
-updateCountdown();
-setInterval(updateCountdown, 1000);
 
 document.querySelectorAll(".reason-card").forEach(card => {
   card.addEventListener("click", () => {
