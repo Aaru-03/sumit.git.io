@@ -1,6 +1,6 @@
 // Personalise these two values before publishing.
 const GIRLFRIEND_NAME = "Aarju";
-const YOUR_NAME = "Yours, always";
+const YOUR_NAME = "Yours Sumit";
 
 document.title = `Happy New Year, ${GIRLFRIEND_NAME} ❤️`;
 document.querySelectorAll("#herName").forEach(el => el.textContent = GIRLFRIEND_NAME);
